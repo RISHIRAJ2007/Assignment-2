@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+    body { 
+        font-family: serif; 
+        text-align: center; 
+        background: #f7f6f4;
+        margin: 0;
+        padding: 40px 20px;
+    }
+
+    h1 { 
+        font-size: 32px; 
+        line-height: 1.3; 
+        margin-bottom: 10px; 
+    }
+
+    p.sub {
+        color: #666; 
+        margin-bottom: 40px;
+        font-size: 16px;
+    }
+
+    .plans { 
+        display: flex; 
+        justify-content: center; 
+        gap: 40px; 
+        flex-wrap: wrap;
+    }
+
+    .plan { 
+        width: 260px; 
+        background: white;
+        padding: 25px;
+        border-radius: 12px;
+        box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+        transition: 0.3s;
+    }
+
+    .plan:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+
+    .price { 
+        font-size: 28px; 
+        font-weight: bold; 
+        margin: 5px 0;
+    }
+
+    .green { color: green; }
+    .gold { color: goldenrod; }
+    .blue { color: #2c2ca0; }
+
+    p { 
+        margin: 5px 0;
+        color: #555;
+        font-size: 15px;
+        line-height: 1.4;
+    }
+
+    button { 
+        margin-top: 15px; 
+        padding: 8px 20px; 
+        font-size: 16px; 
+        background: black;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background: #333;
+    }
+</style>
+</head>
+<body>
+
+<h1>Choose a plan that’s right for<br>your business</h1>
+<p class="sub">We collect reviews from our users so you can get an honest opinion of what<br>
+their experience with our website is really like!</p>
+
+<div class="plans">
+
+    <div class="plan">
+        <h3>Starter Plan</h3>
+        <div class="price green">Free</div>
+        <p>Per month</p>
+        <p>We collect reviews from our users so you can get an honest opinion of our website.</p>
+        <button>Start Now</button>
+    </div>
+
+    <div class="plan">
+        <h3>Premium Plan</h3>
+        <div class="price gold">$39.00</div>
+        <p>Per month</p>
+        <p>We collect reviews from our users so you can get an honest opinion of our website.</p>
+        <button>Start Now</button>
+    </div>
+
+    <div class="plan">
+        <h3>Business Plan</h3>
+        <div class="price blue">$59.00</div>
+        <p>Per month</p>
+        <p>We collect reviews from our users so you can get an honest opinion of our website.</p>
+        <button>Start Now</button>
+    </div>
+
+</div>
+
+</body>
+</html>
+
